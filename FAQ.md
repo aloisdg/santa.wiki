@@ -3,7 +3,7 @@
 ## Général
 
 ### Quand est la soirée ?
-Le samedi 8 décembre 2018.
+Le samedi 8 décembre 2018 à 19h.
 
 ### Où se trouve la soirée
 Chez Kim et Alois au 155, bd Gabriel Péri 92240 Malakoff.
@@ -64,6 +64,9 @@ Le code est simple, mais fait rapidement.
 // todo
 
 ### Comment allons-nous nous organiser pour les frais du repas ?
+// todo
+
+### Puis-je aider à cuisiner?
 // todo
 
 
