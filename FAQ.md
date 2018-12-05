@@ -58,16 +58,19 @@ Le code est simple, mais fait rapidement.
 ## Repas
 
 ### Où signaler des allergies ou un régime particulier ?
-// todo
+L'idéal est de me contacter par SMS ou par MP pour me le signaler directement.
+Nous ferons en sorte de prendre cela en compte dans la mesure du possible.
+Le menu est composé de multiple plats. Chacun devrait y trouver son compte.
 
 ### Dois-je apporter quelque chose pour le repas ?
-// todo
+Nous (Kim et Alois) sommes en train de faire toutes les courses. Pour le repas, vous n'avez rien de particulier à apporter. Maintenant si vous souhaitez tout de même apportez quoique ce soit, merci de me le transmettre pour que nous puissions nous organiser en conséquence. Cela peut être une bouteille singulière, une entrée traditionnelle de votre famille ou une patisserie faite avec amour par exemple.
 
 ### Comment allons-nous nous organiser pour les frais du repas ?
-// todo
+Nous sommes en train de faire des comptes de notre côté. Une grosse partie sera à notre charge (c'est cadeau). Le reste sera partagé entre les 15 invités. Je ne souhaite pas courrir après chacun d'entre vous. Merci de prévoir la somme demandée le jour J. Repas de Noël oblige, ce sera plus cher que le cout d'un Kebab. Cela devrait tourner autour de 15€.
 
-### Puis-je aider à cuisiner?
-// todo
+### Puis-je aider à cuisiner ?
+Cela ne devrait pas être nécessaire. Mais merci de proposer :)
 
-
-
+### Quand pourrons-nous voir le menu ?
+Pour le moment, c'est une surprise. Il sera révelé en tant voulu.
+<!-- ;) https://docs.google.com/document/d/1B1KgqmWh-Yb-grnAEvbr8xsPnPHztkr18hn7_gt2Mug/edit?usp=sharing -->
