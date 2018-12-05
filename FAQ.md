@@ -66,11 +66,11 @@ Le menu est composé de multiple plats. Chacun devrait y trouver son compte.
 Nous (Kim et Alois) sommes en train de faire toutes les courses. Pour le repas, vous n'avez rien de particulier à apporter. Maintenant si vous souhaitez tout de même apportez quoique ce soit, merci de me le transmettre pour que nous puissions nous organiser en conséquence. Cela peut être une bouteille singulière, une entrée traditionnelle de votre famille ou une patisserie faite avec amour par exemple.
 
 ### Comment allons-nous nous organiser pour les frais du repas ?
-Nous sommes en train de faire des comptes de notre côté. Une grosse partie sera à notre charge (c'est cadeau). Le reste sera partagé entre les 15 invités. Je ne souhaite pas courrir après chacun d'entre vous. Merci de prévoir la somme demandée le jour J. Repas de Noël oblige, ce sera plus cher que le cout d'un Kebab. Cela devrait tourner autour de 15€.
+Nous sommes en train de faire des comptes de notre côté. Une grosse partie sera à notre charge (c'est cadeau). Le reste sera partagé entre les 15 invités. Repas de Noël oblige, ce sera plus cher que le cout d'un Kebab. Cela devrait tourner autour de 15€. Merci de vous organiser.
 
 ### Puis-je aider à cuisiner ?
-Cela ne devrait pas être nécessaire. Mais merci de proposer :)
+Cela ne devrait pas être nécessaire. Nous avons déjà des bras en rab. Mais merci de proposer :)
 
 ### Quand pourrons-nous voir le menu ?
-Pour le moment, c'est une surprise. Il sera révelé en tant voulu.
+Pour le moment, c'est une surprise. Il sera révelé en temps voulu.
 <!-- ;) https://docs.google.com/document/d/1B1KgqmWh-Yb-grnAEvbr8xsPnPHztkr18hn7_gt2Mug/edit?usp=sharing -->
