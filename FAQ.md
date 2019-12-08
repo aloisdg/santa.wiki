@@ -2,11 +2,16 @@
 
 ## Secret Santa
 
+
+### Est-ce que le cadeau doit être sérieux ?
+Oui. Evitez de prendre trop de risque. Le but est que le cadeau plaise à votre cible. En cas de doute, posez-la question à une tierce personne.
+
 ### Quel est la fourchette de prix du cadeau ?
-// todo: add why you should use a fixed price
+Cette année on part sur 20€ environ.
 
 ### Que faire si je ne sais pas qui est ma cible ?
-// todo: add list participant
+
+Il suffit de me poser la question.
 
 ### Que faire si je ne sais pas quoi offrir à ma cible ?
 Tel un espion faites des recherches sur la personne. Internet fourmille de données privées.
