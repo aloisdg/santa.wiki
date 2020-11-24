@@ -4,7 +4,7 @@
 
 
 ### Est-ce que le cadeau doit être sérieux ?
-Oui. Evitez de prendre trop de risque. Le but est que le cadeau plaise à votre cible. En cas de doute, posez-la question à son allié ou à une tierce personne.
+Oui. Evitez de prendre trop de risque. Le but est que le cadeau plaise à votre cible. En cas de doute, posez-la question à une tierce personne.
 
 ### Quel est la fourchette de prix du cadeau ?
 Cette année on part sur 20€ environ.
