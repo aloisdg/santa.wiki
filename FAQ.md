@@ -2,6 +2,8 @@
 
 ## Secret Santa
 
+### Que dois-je écrire en expéditeur ?
+Excellente question ! Si tu te déclares en tant qu'expéditeur, cela retire l'effet de surprise. Une solution est de déclarer en expéditeur le nom de l'organisateur.
 
 ### Est-ce que le cadeau doit être sérieux ?
 Oui. Evitez de prendre trop de risque. Le but est que le cadeau plaise à votre cible. En cas de doute, posez-la question à une tierce personne.
